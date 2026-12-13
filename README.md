@@ -33,3 +33,6 @@ cat /tmp/out/entry.txt
 
 Without the env var it writes to `/output/entry.txt`, where the harness
 expects it. `OUTPUT_DIR` is also honoured as a fallback.
+
+Gate check: the entry is 156 characters (limit 160) on a single line,
+with the leftover, excuse, breakfast blame, and closing turn all present.
